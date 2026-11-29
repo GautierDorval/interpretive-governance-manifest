@@ -28,6 +28,18 @@ establish implementation conformance.
 
 ---
 
+## Related research publication / Publication de recherche associée
+
+**Book DOI / DOI du livre** [![Book DOI: 10.5281/zenodo.24422492](https://zenodo.org/badge/DOI/10.5281/zenodo.24422492.svg)](https://doi.org/10.5281/zenodo.24422492)
+
+Gautier Dorval (2026). [*Interpretive governance of AI systems: Reconstruction fidelity, control architectures and preliminary empirical studies*](https://doi.org/10.5281/zenodo.24422492). Version 1.0.0. Zenodo.
+
+**EN.** This companion research monograph develops the conceptual framework, control architectures and preliminary situated studies. The versioned normative artifacts remain maintained in this repository; the book provides a separate scholarly synthesis.
+
+**FR.** Cette monographie de recherche associée développe le cadre conceptuel, les architectures de contrôle et des études préliminaires situées. Les artefacts normatifs versionnés restent maintenus dans ce dépôt ; le livre constitue une synthèse scientifique distincte.
+
+Complete English and French monographs, evidence dossiers and reproduction archive. [Book citation / Citation du livre (BibTeX)](docs/publications/zenodo-24422492.bib) · [Author ORCID / ORCID de l’auteur](https://orcid.org/0009-0000-2056-3271).
+
 ## Purpose
 
 Interpretive Governance defines non-negotiable constraints that require
