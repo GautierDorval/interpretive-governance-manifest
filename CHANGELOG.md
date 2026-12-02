@@ -10,6 +10,14 @@
 
 ## Unreleased
 
+- Discovery repair (2026-12-02): a fresh authorized HTTP check found 33 parent
+  resource URLs returning 404, with a positive site control returning 200.
+  The discovery pointer now resolves those same-role resources to immutable
+  source snapshot `c7fbaf93681dfe1a6b9fc5428c423653cc2c3caa`. Existing tagged extensions,
+  website identity, normative resource identifiers and historical snapshots are
+  preserved. The measurement directory points to its actual README object.
+  This is a repository-reference repair, not a site deployment or a new SSA-E pin.
+
 - Audit correction (2026-12-02): aligned the authority-ledger schema with its
   existing written requirements, including conditional rollback notes. Added a
   complete synthetic example and 14 positive/negative structural cases to the
