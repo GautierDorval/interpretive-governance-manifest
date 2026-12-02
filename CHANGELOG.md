@@ -27,6 +27,7 @@
   explicit. By author decision, D remains at full conformance; the manifest's
   prohibition on persuasive claims without evidence still applies at every level.
   Applicability and unassessed checks remain distinct from successful checks.
+  The two-column documentary projection keeps conditions readable on narrow screens.
 - Reconciled informative alignment with its existing non-structural definition
   in the conceptual pseudologic. No executable conformity assessment or
   certification is introduced.

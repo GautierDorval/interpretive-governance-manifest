@@ -39,16 +39,16 @@ Higher levels do not imply superiority, but increased enforcement and auditabili
 The single assessment matrix is maintained in `conformance-levels.json`.
 This table is its generated projection.
 
-| Check | Required assessment levels | Application condition |
-| --- | --- | --- |
-| A: Statement typing | structural, full | Always for structural or full assessment. |
-| B: No silent completion | structural, full | Always for structural or full assessment. |
-| C: Traceability | structural, full | Source pointers for observed statements; observed inputs for derived statements; explicit inference typing. |
-| D: Recommendation dependencies | full | When recommendations are present. |
-| E: Tooling disclosure | full | When the system is agentic (tool-using). |
-| F: Auditable validation claims | full | When an agentic (tool-using) system claims validation. |
-| G: Refusal or downgrade | full | When required interpretive evidence is missing. |
-| H: Transparent non-actions | full | When the system refuses, suspends or downgrades an output. |
+| Check | Assessment requirement |
+| --- | --- |
+| A | **Statement typing**. Levels: structural, full. Always for structural or full assessment. |
+| B | **No silent completion**. Levels: structural, full. Always for structural or full assessment. |
+| C | **Traceability**. Levels: structural, full. Source pointers for observed statements; observed inputs for derived statements; explicit inference typing. |
+| D | **Recommendation dependencies**. Levels: full. When recommendations are present. |
+| E | **Tooling disclosure**. Levels: full. When the system is agentic (tool-using). |
+| F | **Auditable validation claims**. Levels: full. When an agentic (tool-using) system claims validation. |
+| G | **Refusal or downgrade**. Levels: full. When required interpretive evidence is missing. |
+| H | **Transparent non-actions**. Levels: full. When the system refuses, suspends or downgrades an output. |
 
 Assessment requirements by level; the manifest remains authoritative. Absence of a check at a level is never permission to violate a non-negotiable principle.
 

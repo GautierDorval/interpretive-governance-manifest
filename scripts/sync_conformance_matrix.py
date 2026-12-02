@@ -42,10 +42,10 @@ def validate_source(document):
 def render(document):
     rows = [START, "", "The single assessment matrix is maintained in `conformance-levels.json`.",
             "This table is its generated projection.", "",
-            "| Check | Required assessment levels | Application condition |",
-            "| --- | --- | --- |"]
+            "| Check | Assessment requirement |",
+            "| --- | --- |"]
     for item in document["assessment_matrix"]["checks"]:
-        rows.append(f"| {item['id']}: {item['name']} | {', '.join(item['required_at'])} | {item['applies_when']} |")
+        rows.append(f"| {item['id']} | **{item['name']}**. Levels: {', '.join(item['required_at'])}. {item['applies_when']} |")
     rows += ["", document["assessment_matrix"]["scope"], "",
              document["assessment_matrix"]["not_applicable"], "",
              "Check D remains at full conformance. The manifest prohibition on persuasive",
