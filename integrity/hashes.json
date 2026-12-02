@@ -1,6 +1,6 @@
 {
-  ".well-known/interpretive-governance.json": "d3c5ff8d2e0d64e7ce9d9bbbce9b6ee24f5d59f627f8884fec6606de8d93c9b0",
-  "CHANGELOG.md": "2acd56d7f37ab5eff8b2ab34c0b40ed2a7401b845545f22b71f067f482462b18",
+  ".well-known/interpretive-governance.json": "d9c8ebdfc7346d79736cd4bc30886f621798786aafc6f963c8063590487827a6",
+  "CHANGELOG.md": "99b4390ea7c1797a2f2ac666f73ae5bcd81b1dd86567e73742cac6403df230dd",
   "CONFORMANCE.md": "7adff3acaad06827e74cb63758d6285ead7dd2875b8348396ae9aa9b99e2df1d",
   "VALIDATOR.md": "0f059ba47398b111c4b606696b9a5128df7f3b6ee7b7c33aa21448ac9eeb0d9f",
   "authority-graph.jsonld": "cdcc3faa26581dd5577b35aed8e64d5edf9ddf064461c9cd276cec1a6132818f",
