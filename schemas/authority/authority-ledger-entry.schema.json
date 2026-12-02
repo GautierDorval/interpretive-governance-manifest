@@ -2,6 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://interpretive-governance.org/schemas/authority/authority-ledger-entry.schema.json",
   "title": "Authority governance — authority ledger entry schema",
+  "$comment": "Structural validation only. A policy-aware consumer MUST resolve action_class against the declared taxonomy_version and policy_version and require reversibility_class and rollback_ref when that action class requires reversibility proof. The presence of a reversibility proof reference alone does not determine that policy condition. The specification also requires UTC timestamps; date-time format validation alone does not enforce their UTC representation. Schema acceptance does not establish policy conformance or evidence validity.",
   "type": "object",
   "additionalProperties": false,
   "required": [

@@ -17,11 +17,12 @@ def validate_source(document):
         raise ValueError("Expected exactly checks A-H in order")
     # Independent expectations from VALIDATOR requirements and the author's
     # 2026-12-02 decision; do not derive these expectations from the projection.
-    expected_levels = {key: ["structural", "full"] for key in "ABC"}
+    expected_levels = {key: ["informative", "structural", "full"] for key in "AB"}
+    expected_levels["C"] = ["structural", "full"]
     expected_levels.update({key: ["full"] for key in "DEFGH"})
     expected_conditions = {
-        "A": "Always for structural or full assessment.",
-        "B": "Always for structural or full assessment.",
+        "A": "Always for every declared level.",
+        "B": "Always for every declared level.",
         "C": "Source pointers for observed statements; observed inputs for derived statements; explicit inference typing.",
         "D": "When recommendations are present.",
         "E": "When the system is agentic (tool-using).",
@@ -34,6 +35,11 @@ def validate_source(document):
             raise ValueError("Assessment level drift: " + row["id"])
         if row["applies_when"] != expected_conditions[row["id"]]:
             raise ValueError("Applicability drift: " + row["id"])
+    informative = next(x for x in document["conformance_levels"] if x["id"] == "informative")
+    expected_informative = {"reference_manifest", "statement_types_distinguished",
+                            "no_silent_completion", "inferred_content_not_presented_as_fact"}
+    if set(informative["requirements"]) != expected_informative:
+        raise ValueError("Informative requirements drift from the existing principles")
     structural = next(x for x in document["conformance_levels"] if x["id"] == "structural")
     if "traceability_to_sources" not in structural["requirements"]:
         raise ValueError("Structural requirements omit traceability")
@@ -69,13 +75,16 @@ def check(write=False):
             raise ValueError("Stale conformance matrix projection: " + name)
     pseudo = (ROOT / "validator.pseudologic.txt").read_text(encoding="utf-8")
     for marker in ('conformance-levels.json.assessment_matrix', 'results["H"]',
+                   'required_for("informative")', 'if not results["A"]:',
                    'required_for("structural")', 'required_for("full")',
                    'trace_bundle_is_auditable(trace_bundle)', 'known_manifest_violation'):
         if marker not in pseudo:
             raise ValueError("Missing conceptual consumer obligation: " + marker)
     # Counterexamples: the previously missing checks and a conditional check
     # becoming unconditional must be rejected by this documentary guard.
-    for key, field, value in [("C", "required_at", ["full"]),
+    for key, field, value in [("A", "required_at", ["structural", "full"]),
+                              ("B", "required_at", ["structural", "full"]),
+                              ("C", "required_at", ["full"]),
                               ("D", "required_at", []),
                               ("H", "required_at", []),
                               ("E", "applies_when", "Always.")]:
@@ -86,7 +95,7 @@ def check(write=False):
         except ValueError:
             continue
         raise AssertionError("Accepted documentary drift: " + key)
-    print("Conformance matrix: A-H, two projections and four drift counterexamples passed; no implementation assessed.")
+    print("Conformance matrix: A-H, two projections and six drift counterexamples passed; no implementation assessed.")
 
 
 if __name__ == "__main__":

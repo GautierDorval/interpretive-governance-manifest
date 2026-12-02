@@ -47,3 +47,4 @@ examples/judge-panel-declaration.example.json
 examples/false-neighbor-behavioral-run.example.json
 examples/proximity-causality-evaluation-run.example.json
 examples/causal-context-layer.example.json
+schemas/authority/README.md

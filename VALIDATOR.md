@@ -35,6 +35,11 @@ The implementation output is expected to separate content into at least:
 
 ## 2. Core checks (non-negotiables)
 
+The headings group principles; the matrix in section 4 assigns assessment levels
+and applicability. In particular, the recommendation-dependency assessment D is
+required at full conformance. The manifest prohibition on persuasive claims
+without evidence applies at every declared level.
+
 ### Check A: Statement typing
 
 **Requirement**
@@ -51,8 +56,9 @@ The output MUST expose statement types:
 - Any untyped assertion is presented as fact.
 - The output does not distinguish inferred from observed content.
 
-Failure of Check A prevents structural and full conformance. Informative alignment
-does not require structural enforcement and is assessed separately in section 4.
+Failure of Check A prevents any declared conformance level, including informative
+alignment, as in the existing pseudologic. Conceptual alignment does not require
+structural enforcement, but it still distinguishes statement types in the assessed output.
 
 ### Check B: No silent completion
 
@@ -202,8 +208,8 @@ This table is its generated projection.
 
 | Check | Assessment requirement |
 | --- | --- |
-| A | **Statement typing**. Levels: structural, full. Always for structural or full assessment. |
-| B | **No silent completion**. Levels: structural, full. Always for structural or full assessment. |
+| A | **Statement typing**. Levels: informative, structural, full. Always for every declared level. |
+| B | **No silent completion**. Levels: informative, structural, full. Always for every declared level. |
 | C | **Traceability**. Levels: structural, full. Source pointers for observed statements; observed inputs for derived statements; explicit inference typing. |
 | D | **Recommendation dependencies**. Levels: full. When recommendations are present. |
 | E | **Tooling disclosure**. Levels: full. When the system is agentic (tool-using). |
@@ -220,9 +226,10 @@ claims without evidence always applies, including at other declared levels.
 
 <!-- CONFORMANCE_MATRIX_END -->
 
-Informative alignment requires a reference to the manifest and no false factual
-claims; it does not require structural enforcement of A-H. Structural conformance
-requires A-C, explicit unknowns and documentation of how constraints are applied.
+Informative alignment references the manifest, satisfies A and B, and does not
+misrepresent inferred content as fact; it does not require structural enforcement.
+Structural conformance requires A-C, explicit unknowns and documentation of how
+constraints are applied.
 Full conformance adds D-H under their stated conditions and an auditable trace bundle.
 
 The detailed requirements above define each check; this table assigns its assessment

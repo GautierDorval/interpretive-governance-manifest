@@ -24,7 +24,10 @@ FUNCTION validate(output, trace_bundle, assessment_context):
   # is recorded as not_applicable with its reason; missing evidence for an applicable
   # check is not a pass. required_for(level) reads the matrix, not a second check list.
   # The manifest remains authoritative for every level, including Check D's principle.
-  if references_manifest(output) and minimal_truthfulness(output):
+  if not results["A"]:
+    return { level: "non_conformant", results, reason: "missing statement typing" }
+
+  if references_manifest(output) and required_checks_satisfied(required_for("informative"), results) and inferred_content_is_not_presented_as_fact(output):
     level = "informative"
 
   if required_checks_satisfied(required_for("structural"), results) and explicit_unknowns_present(output) and constraints_are_documented(output):

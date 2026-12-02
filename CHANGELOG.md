@@ -18,8 +18,10 @@
   preserved. The measurement directory points to its actual README object.
   This is a repository-reference repair, not a site deployment or a new SSA-E pin.
 
-- Audit correction (2026-12-02): aligned the authority-ledger schema with its
-  existing written requirements, including conditional rollback notes. Added a
+- Audit correction (2026-12-02): aligned unconditional ledger-field presence and
+  executed-rollback fields with the written specification. Action-class reversibility
+  requirements and other semantic obligations remain explicit policy-aware checks,
+  not guarantees of structural schema acceptance. Added a
   complete synthetic example and 14 positive/negative structural cases to the
   permanent schema check; these are not runtime authorization tests.
 - Added one A-H assessment matrix and generated its CONFORMANCE/VALIDATOR
@@ -28,9 +30,13 @@
   prohibition on persuasive claims without evidence still applies at every level.
   Applicability and unassessed checks remain distinct from successful checks.
   The two-column documentary projection keeps conditions readable on narrow screens.
-- Reconciled informative alignment with its existing non-structural definition
-  in the conceptual pseudologic. No executable conformity assessment or
-  certification is introduced.
+- Preserved the pre-audit pseudologic requirements A and B for informative
+  alignment, including the rejection of missing statement typing. The matrix and
+  level description distinguish inference from fact without claiming to decide
+  factual truth. Six drift counterexamples guard the matrix. No executable
+  conformity assessment or certification is introduced.
+- Bounded discovery repair to the entrypoint: remaining active-document navigation
+  links to former site paths are not claimed repaired.
 - Repaired the historical graph's H-Layer reference using the byte-identical
   artifact at v1.4.1, regenerated both projections, and corrected the duplicate
   section 7 numbering in CONFORMANCE. Existing tags and version snapshots are

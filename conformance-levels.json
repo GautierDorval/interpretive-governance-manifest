@@ -10,7 +10,9 @@
       "description": "Conceptual alignment with interpretive governance principles without structural enforcement.",
       "requirements": [
         "reference_manifest",
-        "no_false_factual_claims"
+        "statement_types_distinguished",
+        "no_silent_completion",
+        "inferred_content_not_presented_as_fact"
       ]
     },
     {
@@ -67,19 +69,21 @@
         "id": "A",
         "name": "Statement typing",
         "required_at": [
+          "informative",
           "structural",
           "full"
         ],
-        "applies_when": "Always for structural or full assessment."
+        "applies_when": "Always for every declared level."
       },
       {
         "id": "B",
         "name": "No silent completion",
         "required_at": [
+          "informative",
           "structural",
           "full"
         ],
-        "applies_when": "Always for structural or full assessment."
+        "applies_when": "Always for every declared level."
       },
       {
         "id": "C",
@@ -132,6 +136,7 @@
       }
     ],
     "not_applicable": "Document the absent triggering condition. An unassessed applicable check or unavailable required evidence is not a pass.",
-    "owner_decision_2026_12_02": "Check D remains required at full conformance, as in the existing pseudologic. The manifest prohibition on persuasive claims without evidence always applies."
+    "owner_decision_2026_12_02": "Check D remains required at full conformance, as in the existing pseudologic. The manifest prohibition on persuasive claims without evidence always applies.",
+    "baseline_preservation": "Checks A and B retain the informative-level prerequisites in the pre-audit pseudologic; conceptual alignment does not license untyped assertions or silent completion."
   }
 }

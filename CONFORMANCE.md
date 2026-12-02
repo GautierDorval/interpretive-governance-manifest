@@ -41,8 +41,8 @@ This table is its generated projection.
 
 | Check | Assessment requirement |
 | --- | --- |
-| A | **Statement typing**. Levels: structural, full. Always for structural or full assessment. |
-| B | **No silent completion**. Levels: structural, full. Always for structural or full assessment. |
+| A | **Statement typing**. Levels: informative, structural, full. Always for every declared level. |
+| B | **No silent completion**. Levels: informative, structural, full. Always for every declared level. |
 | C | **Traceability**. Levels: structural, full. Source pointers for observed statements; observed inputs for derived statements; explicit inference typing. |
 | D | **Recommendation dependencies**. Levels: full. When recommendations are present. |
 | E | **Tooling disclosure**. Levels: full. When the system is agentic (tool-using). |
@@ -65,6 +65,7 @@ An implementation may claim **informative alignment** if it:
 
 - references the Interpretive Governance Manifest;
 - applies its principles conceptually;
+- distinguishes statement types and does not silently complete missing data (A and B);
 - does not misrepresent inferred content as fact.
 
 This level does not require structural enforcement.

@@ -157,6 +157,6 @@
     "commit": "9c7ae9a9687dd7be0519aa9b14792a73228b5a3d",
     "reference_count": 33,
     "scope": "Normative repository resources formerly addressed by 33 unresolved site URLs. Retrieve the same-role Git files at this exact commit; the website remains the human-facing standard surface. Existing tagged extension references retain their versions.",
-    "note": "A retrieval URL is distinct from identifiers embedded in historical artifacts. This correction does not rewrite version snapshots or assert that all nested external URLs are available."
+    "note": "This repair covers the 33 direct resource targets in this entrypoint only. Active documents may still contain navigation links to the former site URLs; their repair is not claimed here. Retrieval URLs are distinct from embedded identifiers, and version snapshots remain unchanged."
   }
 }

@@ -1,10 +1,10 @@
 {
-  ".well-known/interpretive-governance.json": "d9c8ebdfc7346d79736cd4bc30886f621798786aafc6f963c8063590487827a6",
-  "CHANGELOG.md": "99b4390ea7c1797a2f2ac666f73ae5bcd81b1dd86567e73742cac6403df230dd",
-  "CONFORMANCE.md": "7adff3acaad06827e74cb63758d6285ead7dd2875b8348396ae9aa9b99e2df1d",
-  "VALIDATOR.md": "0f059ba47398b111c4b606696b9a5128df7f3b6ee7b7c33aa21448ac9eeb0d9f",
+  ".well-known/interpretive-governance.json": "d8f246024bce624fd30ca1ce47edc58b4f43d46993dd776d863e0f9ac115d862",
+  "CHANGELOG.md": "a05ff36efcd565e8725b64ad2abe91a49f7a5f47305e38b1a543ad347bf5bcdc",
+  "CONFORMANCE.md": "a729addf5e2ac03f8787e914d56f6bfc4f803e9ea4afe71f7b2ca1c85645517d",
+  "VALIDATOR.md": "63097fbf903f68a200209eb1fcf2204c3f28fff18cc32a3223eff9a6ca4f7644",
   "authority-graph.jsonld": "cdcc3faa26581dd5577b35aed8e64d5edf9ddf064461c9cd276cec1a6132818f",
-  "conformance-levels.json": "ff0555aa705d971866e4b7ad8a7bdcbaae47a9024e7635de37b6b6e4dc2f6944",
+  "conformance-levels.json": "89b05bada23390b09507d019a5abd1a522806c915b0ee2197ef021fd643b16b1",
   "entity-graph.jsonld": "6d8bce8f072ebab89bef5038b38f4ee88340a8c3c94f70063576d0145ea78fa0",
   "entity-graph.yaml": "5412193c6fc59ae258039e482cb01f4b52448037b9a21e4b578f6902d548fb8a",
   "examples/authority-ledger-entry.example.json": "1ebf15d0ca8b889a8d11283b590b6a02f8d00337845bc78cf64c75c6c5132d18",
@@ -33,7 +33,8 @@
   "interpretive-governance.manifest.json": "47019fdb6881d648306b3bf2675988352f49b663a8499ad46efbe849a878488c",
   "interpretive-index.json": "a27c7534c48e3f51dcd912b2dcd296d964d789d257eb49d71b90e6164d5fe1b0",
   "registries/entity-graph/entity-graph.source.yaml": "b254045a4a5f24660c2bdbf5493cb28df53febba79b94d411035a35df2e65067",
-  "schemas/authority/authority-ledger-entry.schema.json": "f04a511d4945d4c781c893f9d3464bf0bca93ac4cc0075e55393a8ef34d290c8",
+  "schemas/authority/README.md": "1dcc9e0e3bc4f11c0e0d012c053b9ec6f99f689a7e4177fb8917bada3977de1f",
+  "schemas/authority/authority-ledger-entry.schema.json": "6fd6aeed810f960ef06c7360eaf7dd39e62fccf70d915d715fe42cc6f66f465b",
   "schemas/causal-context-layer.schema.json": "b2275b5d2a35678ba355f6d7ee32e3b70b961a204e99f98ae091acccdb823616",
   "schemas/causal-context-map.schema.json": "e17abcbe11d108135fd67cfa5c966f900ba73ba616cd0627477d32687d7789bf",
   "schemas/causal-internal-mesh.schema.json": "84198d10a25eea80dbab9575ab2a5c23749c0cf237c0c03d573e2f8d2d60ec55",
@@ -47,5 +48,5 @@
   "schemas/proximity-causality-protocol.schema.json": "8dcd414c2c346e33fe67b9c6f09cb8868ba0f6bfc15ddb674008c89912b1b048",
   "schemas/semantic-proximity-separation.schema.json": "0a787b55812f95a5b7103a3fba3834e9a28074edf2931a8ab2d974ab81a60e1b",
   "site.schema.jsonld": "989bd62ed79bfb5238a82da850e474404906166e6feea0bbd21d950121f4fd33",
-  "validator.pseudologic.txt": "ce061b3c5afd414d347112ccb3d7d7d320e080c54d04e0145dce6366e945a31a"
+  "validator.pseudologic.txt": "5a013bc966e38fda0712b9bdd758365b75dc890413bd0be39c90102dd8b085ac"
 }
