@@ -1,0 +1,19 @@
+{
+  "entry_id": "EXAMPLE-0001",
+  "timestamp": "2026-12-02T00:00:00Z",
+  "actor_identity": "synthetic-example-actor",
+  "environment": "sandbox",
+  "intent_summary": "Illustrate a denied authority decision; no real action executed",
+  "action_class": "read",
+  "target": "urn:example:resource",
+  "surface": "internal",
+  "data_sensitivity": "none",
+  "taxonomy_version": "1.0.0",
+  "policy_version": "1.0.0",
+  "proof_model_version": "1.0.0",
+  "rule_path": "example.deny",
+  "decision": "deny",
+  "proof_refs": [{"type": "auditability", "ref": "urn:example:synthetic-audit-record"}],
+  "constraints": ["no-execution"],
+  "notes": "Synthetic structural example, not an authorization or a production receipt."
+}

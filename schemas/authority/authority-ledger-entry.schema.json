@@ -16,9 +16,12 @@
     "data_sensitivity",
     "taxonomy_version",
     "policy_version",
+    "proof_model_version",
     "rule_path",
     "decision",
-    "proof_refs"
+    "proof_refs",
+    "constraints",
+    "notes"
   ],
   "properties": {
     "entry_id": {
@@ -176,7 +179,7 @@
         "required": ["decision"]
       },
       "then": {
-        "required": ["rollback_of", "rollback_outcome"]
+        "required": ["rollback_of", "rollback_outcome", "rollback_notes"]
       }
     }
   ]

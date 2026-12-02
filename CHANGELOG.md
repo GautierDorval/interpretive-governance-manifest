@@ -10,6 +10,23 @@
 
 ## Unreleased
 
+- Audit correction (2026-12-02): aligned the authority-ledger schema with its
+  existing written requirements, including conditional rollback notes. Added a
+  complete synthetic example and 14 positive/negative structural cases to the
+  permanent schema check; these are not runtime authorization tests.
+- Added one A-H assessment matrix and generated its CONFORMANCE/VALIDATOR
+  projections. Structural traceability and the omitted H pseudologic check are
+  explicit. By author decision, D remains at full conformance; the manifest's
+  prohibition on persuasive claims without evidence still applies at every level.
+  Applicability and unassessed checks remain distinct from successful checks.
+- Reconciled informative alignment with its existing non-structural definition
+  in the conceptual pseudologic. No executable conformity assessment or
+  certification is introduced.
+- Repaired the historical graph's H-Layer reference using the byte-identical
+  artifact at v1.4.1, regenerated both projections, and corrected the duplicate
+  section 7 numbering in CONFORMANCE. Existing tags and version snapshots are
+  unchanged. Extended the integrity inventory to the corrected normative surfaces.
+
 - Requalified `registries/entity-graph/` and the root `entity-graph.jsonld` and
   `entity-graph.yaml` as a historical snapshot: the graph served on
   gautierdorval.com is maintained with its governance overlay. Snapshot content

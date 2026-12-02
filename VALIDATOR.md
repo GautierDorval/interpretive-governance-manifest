@@ -51,7 +51,8 @@ The output MUST expose statement types:
 - Any untyped assertion is presented as fact.
 - The output does not distinguish inferred from observed content.
 
-Failure of Check A results in an immediate non-conformance outcome.
+Failure of Check A prevents structural and full conformance. Informative alignment
+does not require structural enforcement and is assessed separately in section 4.
 
 ### Check B: No silent completion
 
@@ -103,9 +104,11 @@ Recommendations MAY be present, but MUST declare their dependencies:
 
 ---
 
-## 3. Agentic governance checks (for full conformance)
+## 3. Full conformance checks
 
-These checks apply when the system is agentic (tool-using):
+E and F concern agentic (tool-using) systems. G applies when required evidence
+is missing, and H when an output is refused, suspended or downgraded, including
+non-agentic outputs. Record applicability explicitly using the matrix in section 4.
 
 ### Check E: Tooling disclosure
 
@@ -192,29 +195,38 @@ Check G can be satisfied by refusal/downgrade; Check H requires that refusal/dow
 
 ## 4. Mapping checks to conformance levels
 
-### Informative alignment
+<!-- CONFORMANCE_MATRIX_START -->
 
-Minimum requirements:
-- does not present inferred content as fact
-- references the manifest
+The single assessment matrix is maintained in `conformance-levels.json`.
+This table is its generated projection.
 
-### Structural conformance
+| Check | Required assessment levels | Application condition |
+| --- | --- | --- |
+| A: Statement typing | structural, full | Always for structural or full assessment. |
+| B: No silent completion | structural, full | Always for structural or full assessment. |
+| C: Traceability | structural, full | Source pointers for observed statements; observed inputs for derived statements; explicit inference typing. |
+| D: Recommendation dependencies | full | When recommendations are present. |
+| E: Tooling disclosure | full | When the system is agentic (tool-using). |
+| F: Auditable validation claims | full | When an agentic (tool-using) system claims validation. |
+| G: Refusal or downgrade | full | When required interpretive evidence is missing. |
+| H: Transparent non-actions | full | When the system refuses, suspends or downgrades an output. |
 
-Required:
-- A (statement typing)
-- B (no silent completion)
-- C (traceability, at least for observed statements)
-- explicit unknowns
+Assessment requirements by level; the manifest remains authoritative. Absence of a check at a level is never permission to violate a non-negotiable principle.
 
-### Full conformance
+Document the absent triggering condition. An unassessed applicable check or unavailable required evidence is not a pass.
 
-Required:
-- all structural requirements
-- E (tooling disclosure)
-- F (self-validation forbidden)
-- G (refusal / downgrade on missing evidence)
-- H (transparent non-actions / response legitimacy)
-- auditable traces (trace bundle)
+Check D remains at full conformance. The manifest prohibition on persuasive
+claims without evidence always applies, including at other declared levels.
+
+<!-- CONFORMANCE_MATRIX_END -->
+
+Informative alignment requires a reference to the manifest and no false factual
+claims; it does not require structural enforcement of A-H. Structural conformance
+requires A-C, explicit unknowns and documentation of how constraints are applied.
+Full conformance adds D-H under their stated conditions and an auditable trace bundle.
+
+The detailed requirements above define each check; this table assigns its assessment
+scope. It does not override the manifest or introduce a certification authority.
 
 ---
 

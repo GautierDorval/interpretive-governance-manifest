@@ -778,7 +778,7 @@
         "@id": "https://gautierdorval.com/defined-terms/authority-governance"
       },
       "name": "H-Layer (human oversight protocol)",
-      "url": "https://raw.githubusercontent.com/GautierDorval/interpretive-governance-manifest/v1.1.0/ops-pack/H-layer/human-oversight-protocol.md"
+      "url": "https://raw.githubusercontent.com/GautierDorval/interpretive-governance-manifest/v1.4.1/ops-pack/H-layer/human-oversight-protocol.md"
     },
     {
       "@id": "https://gautierdorval.com/defined-terms/p-layer-privacy-lineage",

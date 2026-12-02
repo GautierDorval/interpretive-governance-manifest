@@ -1,9 +1,13 @@
 {
-  "CHANGELOG.md": "70f8335fe109db1fd02e1e0678fffef6858aad28736b3a14cfcdfa1ebdd6a0ee",
+  ".well-known/interpretive-governance.json": "402baa5d7353b2ac2b36fdfcaadd28a6800bceb2043ffbd36be6886a69b1f4ce",
+  "CHANGELOG.md": "a7974bf8dbfe408cdd1500f432933d460f8d0dfb1549362ef7b576e3e2b84307",
+  "CONFORMANCE.md": "42ace426d91dc1b4741a7959967309dc92d7c246c23a2202661a8bdf8b52b642",
+  "VALIDATOR.md": "93a4323cca9ccdb81580717c011bcbf3ed02ed90a69a23f62689c4b2b4e37208",
   "authority-graph.jsonld": "cdcc3faa26581dd5577b35aed8e64d5edf9ddf064461c9cd276cec1a6132818f",
-  "conformance-levels.json": "0a89e0a1648e94d523fd67eebe1fb0ebd067195f9c2af7544f28b36b58561a8f",
-  "entity-graph.jsonld": "f6076d872e408ed4f94532fb2f014c0aa82b7cea9bd060cc3d80b2290cf766f9",
-  "entity-graph.yaml": "e8bdc9f72781af90189035e04dc6cd1043308bc3d6abd3b31e673491d140c2c2",
+  "conformance-levels.json": "ff0555aa705d971866e4b7ad8a7bdcbaae47a9024e7635de37b6b6e4dc2f6944",
+  "entity-graph.jsonld": "6d8bce8f072ebab89bef5038b38f4ee88340a8c3c94f70063576d0145ea78fa0",
+  "entity-graph.yaml": "5412193c6fc59ae258039e482cb01f4b52448037b9a21e4b578f6902d548fb8a",
+  "examples/authority-ledger-entry.example.json": "1ebf15d0ca8b889a8d11283b590b6a02f8d00337845bc78cf64c75c6c5132d18",
   "examples/causal-context-layer.example.json": "59e14da3965325123f2e4cd164bb13d898f447e4db11901c50f17f46e58f7781",
   "examples/causal-context-map.example.json": "cff7cc756f84137b919b546c6532c065a7b6dafc2ddfb1dee8c4592207a9b138",
   "examples/causal-internal-mesh.example.json": "cba23844ae126f188e63aab6635010d3d3df6be5f24884fe96ba182f64890eea",
@@ -28,7 +32,8 @@
   "extensions/semantic-boundary/semantic-boundary.md": "49f1a9f3b2eae4cd97693e0cb7c82ce8bfae40cc85c451b79f659db8bb2b19ae",
   "interpretive-governance.manifest.json": "47019fdb6881d648306b3bf2675988352f49b663a8499ad46efbe849a878488c",
   "interpretive-index.json": "a27c7534c48e3f51dcd912b2dcd296d964d789d257eb49d71b90e6164d5fe1b0",
-  "registries/entity-graph/entity-graph.source.yaml": "ecb903e47885308686b6065d5462b07d50dac30e7433e5aed6493e0cc3b458d0",
+  "registries/entity-graph/entity-graph.source.yaml": "b254045a4a5f24660c2bdbf5493cb28df53febba79b94d411035a35df2e65067",
+  "schemas/authority/authority-ledger-entry.schema.json": "f04a511d4945d4c781c893f9d3464bf0bca93ac4cc0075e55393a8ef34d290c8",
   "schemas/causal-context-layer.schema.json": "b2275b5d2a35678ba355f6d7ee32e3b70b961a204e99f98ae091acccdb823616",
   "schemas/causal-context-map.schema.json": "e17abcbe11d108135fd67cfa5c966f900ba73ba616cd0627477d32687d7789bf",
   "schemas/causal-internal-mesh.schema.json": "84198d10a25eea80dbab9575ab2a5c23749c0cf237c0c03d573e2f8d2d60ec55",
@@ -41,5 +46,6 @@
   "schemas/proximity-causality-evaluation-run.schema.json": "c905af72d5231194fda5a5db82d7b117005f242ba71ca3657124ce64d0adf628",
   "schemas/proximity-causality-protocol.schema.json": "8dcd414c2c346e33fe67b9c6f09cb8868ba0f6bfc15ddb674008c89912b1b048",
   "schemas/semantic-proximity-separation.schema.json": "0a787b55812f95a5b7103a3fba3834e9a28074edf2931a8ab2d974ab81a60e1b",
-  "site.schema.jsonld": "989bd62ed79bfb5238a82da850e474404906166e6feea0bbd21d950121f4fd33"
+  "site.schema.jsonld": "989bd62ed79bfb5238a82da850e474404906166e6feea0bbd21d950121f4fd33",
+  "validator.pseudologic.txt": "ce061b3c5afd414d347112ccb3d7d7d320e080c54d04e0145dce6366e945a31a"
 }

@@ -3,11 +3,14 @@ import json
 import sys
 from pathlib import Path
 from jsonschema import Draft202012Validator
+from test_authority_ledger_contract import validate_ledger_contract
+from sync_conformance_matrix import check as check_conformance_matrix
 
 REQUIRED_MAPPINGS = [
     ("interpretive-governance.manifest.json", "schemas/manifest.schema.json"),
     ("interpretive-index.json", "schemas/interpretive-index.schema.json"),
     ("authority/authority-policy.json", "schemas/authority/authority-policy.schema.json"),
+    ("examples/authority-ledger-entry.example.json", "schemas/authority/authority-ledger-entry.schema.json"),
     ("examples/ctic-compliance-report.example.json", "schemas/ctic-compliance-report.schema.json"),
     ("examples/causal-context-layer.example.json", "schemas/causal-context-layer.schema.json"),
     ("examples/causal-context-map.example.json", "schemas/causal-context-map.schema.json"),
@@ -41,6 +44,16 @@ def validate_pair(data_path: Path, schema_path: Path):
 def main() -> int:
     errors = []
     validated = []
+
+    try:
+        validate_ledger_contract()
+    except Exception as exc:
+        errors.append(f"Authority ledger contract failed: {exc}")
+
+    try:
+        check_conformance_matrix()
+    except Exception as exc:
+        errors.append(f"Conformance matrix failed: {exc}")
 
     for data_rel, schema_rel in REQUIRED_MAPPINGS:
         data_path = Path(data_rel)
