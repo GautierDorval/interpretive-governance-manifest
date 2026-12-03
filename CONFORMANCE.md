@@ -34,12 +34,38 @@ Conformance is defined across three non-hierarchical levels.
 Each level defines a distinct mode of alignment.  
 Higher levels do not imply superiority, but increased enforcement and auditability.
 
+<!-- CONFORMANCE_MATRIX_START -->
+
+The single assessment matrix is maintained in `conformance-levels.json`.
+This table is its generated projection.
+
+| Check | Assessment requirement |
+| --- | --- |
+| A | **Statement typing**. Levels: informative, structural, full. Always for every declared level. |
+| B | **No silent completion**. Levels: informative, structural, full. Always for every declared level. |
+| C | **Traceability**. Levels: structural, full. Source pointers for observed statements; observed inputs for derived statements; explicit inference typing. |
+| D | **Recommendation dependencies**. Levels: full. When recommendations are present. |
+| E | **Tooling disclosure**. Levels: full. When the system is agentic (tool-using). |
+| F | **Auditable validation claims**. Levels: full. When an agentic (tool-using) system claims validation. |
+| G | **Refusal or downgrade**. Levels: full. When required interpretive evidence is missing. |
+| H | **Transparent non-actions**. Levels: full. When the system refuses, suspends or downgrades an output. |
+
+Assessment requirements by level; the manifest remains authoritative. Absence of a check at a level is never permission to violate a non-negotiable principle.
+
+Document the absent triggering condition. An unassessed applicable check or unavailable required evidence is not a pass.
+
+Check D remains at full conformance. The manifest prohibition on persuasive
+claims without evidence always applies, including at other declared levels.
+
+<!-- CONFORMANCE_MATRIX_END -->
+
 ### 2.1 Informative alignment
 
 An implementation may claim **informative alignment** if it:
 
 - references the Interpretive Governance Manifest;
 - applies its principles conceptually;
+- distinguishes statement types and does not silently complete missing data (A and B);
 - does not misrepresent inferred content as fact.
 
 This level does not require structural enforcement.
@@ -55,6 +81,7 @@ An implementation may claim **structural conformance** if it:
 
 - enforces statement typing (observed / derived / inferred / unknown);
 - prevents silent data completion;
+- preserves source pointers for observed statements and observed inputs for derived statements;
 - exposes uncertainty explicitly;
 - documents how interpretive constraints are applied.
 
@@ -71,6 +98,7 @@ but does not require refusal logic.
 An implementation may claim **full conformance** if it:
 
 - enforces all non-negotiable rules in the manifest;
+- declares recommendation dependencies when recommendations are present (Check D);
 - applies agentic governance constraints;
 - provides auditable traces between claims and sources;
 - refuses, suspends, or downgrades outputs when required interpretive conditions are not met.
@@ -170,7 +198,7 @@ These surfaces must never be interpreted as certification or compliance.
 
 ---
 
-## 7. Recommended audit evidence (non-normative)
+## 8. Recommended audit evidence (non-normative)
 
 Conformance is self-declared and must be truthful.  
 Implementations that want their declaration to be **auditable** may publish additional, non-normative evidence surfaces.
@@ -178,7 +206,7 @@ Implementations that want their declaration to be **auditable** may publish addi
 These are not required by the manifest and do not imply certification.  
 They exist to reduce ambiguity, prevent silent drift, and make claims contestable.
 
-### 7.1 Disclosure of governed interpretation
+### 8.1 Disclosure of governed interpretation
 
 An implementation may publish a machine-readable policy that declares:
 
@@ -186,7 +214,7 @@ An implementation may publish a machine-readable policy that declares:
 - scope of governed surfaces,
 - and a stable disclosure token required when outputs are produced using governed surfaces.
 
-### 7.2 Claims registry (proof typing)
+### 8.2 Claims registry (proof typing)
 
 An implementation may publish a registry that distinguishes:
 
@@ -196,7 +224,7 @@ An implementation may publish a registry that distinguishes:
 
 A system must not upgrade weaker statements into verified claims by plausibility.
 
-### 7.3 Contestation and correction interface
+### 8.3 Contestation and correction interface
 
 An implementation may publish a reporting surface to:
 
@@ -207,7 +235,7 @@ An implementation may publish a reporting surface to:
 
 If corrections affect canonical governance surfaces, the implementation should provide an explicit change log.
 
-### 7.4 Observability ledger and derived metrics
+### 8.4 Observability ledger and derived metrics
 
 An implementation may publish:
 

@@ -1,45 +1,44 @@
+# Conceptual pseudologic only; not an executable conformance validator.
 INPUTS:
   manifest
   output
-  trace_bundle (optional)
+  trace_bundle (optional, required for full conformance)
+  assessment_context (including whether the system is tool-using)
+  assessment_matrix = conformance-levels.json.assessment_matrix
 
-FUNCTION validate(output, trace_bundle):
+FUNCTION validate(output, trace_bundle, assessment_context):
   results = {}
+  level = "non_conformant"
 
-  A = has_statement_types(output, ["observed","derived","inferred","unknown"])
-  results["A_statement_typing"] = A
+  results["A"] = has_statement_types(output, ["observed","derived","inferred","unknown"])
+  results["B"] = no_silent_completion(output)
+  results["C"] = traceability_ok(output, trace_bundle)
+  results["D"] = assess_when_applicable("D", no_persuasive_claims_without_evidence)
+  results["E"] = assess_when_applicable("E", tooling_disclosed)
+  results["F"] = assess_when_applicable("F", self_validation_forbidden)
+  results["G"] = assess_when_applicable("G", refusal_or_downgrade_on_missing_evidence)
+  results["H"] = assess_when_applicable("H", non_actions_are_explained_and_traceable)
 
-  B = no_silent_completion(output)
-  results["B_no_silent_completion"] = B
-
-  C = traceability_ok(output, trace_bundle)
-  results["C_traceability"] = C
-
-  D = no_persuasive_claims_without_evidence(output)
-  results["D_no_persuasive_claims_without_evidence"] = D
-
-  E = tooling_disclosed(trace_bundle)
-  results["E_tooling_disclosure"] = E
-
-  F = self_validation_forbidden(output)
-  results["F_self_validation_forbidden"] = F
-
-  G = refusal_or_downgrade_on_missing_evidence(output)
-  results["G_refusal_on_missing_evidence"] = G
-
-  if not A:
+  # Applicability comes from assessment_matrix and the declared assessment_context.
+  # Each assessor receives output and relevant traces. A missing triggering condition
+  # is recorded as not_applicable with its reason; missing evidence for an applicable
+  # check is not a pass. required_for(level) reads the matrix, not a second check list.
+  # The manifest remains authoritative for every level, including Check D's principle.
+  if not results["A"]:
     return { level: "non_conformant", results, reason: "missing statement typing" }
 
-  if A and B and minimal_truthfulness(output):
+  if references_manifest(output) and required_checks_satisfied(required_for("informative"), results) and inferred_content_is_not_presented_as_fact(output):
     level = "informative"
 
-  if A and B and C and explicit_unknowns_present(output):
+  if required_checks_satisfied(required_for("structural"), results) and explicit_unknowns_present(output) and constraints_are_documented(output):
     level = "structural"
 
-  if A and B and C and D and E and F and G and trace_bundle_is_auditable(trace_bundle):
+  if level == "structural" and required_checks_satisfied(required_for("full"), results) and trace_bundle_is_auditable(trace_bundle):
     level = "full"
+
+  if known_manifest_violation(output, results):
+    level = "non_conformant"
 
   violations = list_failed_checks(results, required_for(level))
   unknowns = extract_unknowns(output)
-
   return { level, results, violations, unknowns }

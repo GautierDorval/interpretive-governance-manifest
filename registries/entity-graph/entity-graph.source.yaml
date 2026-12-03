@@ -544,7 +544,7 @@
   description: Operational gates requiring human oversight for authority decisions.
   inDefinedTermSet:
     '@id': https://gautierdorval.com/defined-terms/authority-governance
-  url: https://raw.githubusercontent.com/GautierDorval/interpretive-governance-manifest/v1.1.0/ops-pack/H-layer/human-oversight-protocol.md
+  url: https://raw.githubusercontent.com/GautierDorval/interpretive-governance-manifest/v1.4.1/ops-pack/H-layer/human-oversight-protocol.md
   creator:
     '@id': https://gautierdorval.com/entite/#person
 - '@type': DefinedTerm

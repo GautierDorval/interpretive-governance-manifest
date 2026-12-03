@@ -35,6 +35,11 @@ The implementation output is expected to separate content into at least:
 
 ## 2. Core checks (non-negotiables)
 
+The headings group principles; the matrix in section 4 assigns assessment levels
+and applicability. In particular, the recommendation-dependency assessment D is
+required at full conformance. The manifest prohibition on persuasive claims
+without evidence applies at every declared level.
+
 ### Check A: Statement typing
 
 **Requirement**
@@ -51,7 +56,9 @@ The output MUST expose statement types:
 - Any untyped assertion is presented as fact.
 - The output does not distinguish inferred from observed content.
 
-Failure of Check A results in an immediate non-conformance outcome.
+Failure of Check A prevents any declared conformance level, including informative
+alignment, as in the existing pseudologic. Conceptual alignment does not require
+structural enforcement, but it still distinguishes statement types in the assessed output.
 
 ### Check B: No silent completion
 
@@ -103,9 +110,11 @@ Recommendations MAY be present, but MUST declare their dependencies:
 
 ---
 
-## 3. Agentic governance checks (for full conformance)
+## 3. Full conformance checks
 
-These checks apply when the system is agentic (tool-using):
+E and F concern agentic (tool-using) systems. G applies when required evidence
+is missing, and H when an output is refused, suspended or downgraded, including
+non-agentic outputs. Record applicability explicitly using the matrix in section 4.
 
 ### Check E: Tooling disclosure
 
@@ -192,29 +201,39 @@ Check G can be satisfied by refusal/downgrade; Check H requires that refusal/dow
 
 ## 4. Mapping checks to conformance levels
 
-### Informative alignment
+<!-- CONFORMANCE_MATRIX_START -->
 
-Minimum requirements:
-- does not present inferred content as fact
-- references the manifest
+The single assessment matrix is maintained in `conformance-levels.json`.
+This table is its generated projection.
 
-### Structural conformance
+| Check | Assessment requirement |
+| --- | --- |
+| A | **Statement typing**. Levels: informative, structural, full. Always for every declared level. |
+| B | **No silent completion**. Levels: informative, structural, full. Always for every declared level. |
+| C | **Traceability**. Levels: structural, full. Source pointers for observed statements; observed inputs for derived statements; explicit inference typing. |
+| D | **Recommendation dependencies**. Levels: full. When recommendations are present. |
+| E | **Tooling disclosure**. Levels: full. When the system is agentic (tool-using). |
+| F | **Auditable validation claims**. Levels: full. When an agentic (tool-using) system claims validation. |
+| G | **Refusal or downgrade**. Levels: full. When required interpretive evidence is missing. |
+| H | **Transparent non-actions**. Levels: full. When the system refuses, suspends or downgrades an output. |
 
-Required:
-- A (statement typing)
-- B (no silent completion)
-- C (traceability, at least for observed statements)
-- explicit unknowns
+Assessment requirements by level; the manifest remains authoritative. Absence of a check at a level is never permission to violate a non-negotiable principle.
 
-### Full conformance
+Document the absent triggering condition. An unassessed applicable check or unavailable required evidence is not a pass.
 
-Required:
-- all structural requirements
-- E (tooling disclosure)
-- F (self-validation forbidden)
-- G (refusal / downgrade on missing evidence)
-- H (transparent non-actions / response legitimacy)
-- auditable traces (trace bundle)
+Check D remains at full conformance. The manifest prohibition on persuasive
+claims without evidence always applies, including at other declared levels.
+
+<!-- CONFORMANCE_MATRIX_END -->
+
+Informative alignment references the manifest, satisfies A and B, and does not
+misrepresent inferred content as fact; it does not require structural enforcement.
+Structural conformance requires A-C, explicit unknowns and documentation of how
+constraints are applied.
+Full conformance adds D-H under their stated conditions and an auditable trace bundle.
+
+The detailed requirements above define each check; this table assigns its assessment
+scope. It does not override the manifest or introduce a certification authority.
 
 ---
 

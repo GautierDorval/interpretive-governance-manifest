@@ -10,6 +10,38 @@
 
 ## Unreleased
 
+- Discovery repair (2026-12-02): a fresh authorized HTTP check found 33 parent
+  resource URLs returning 404, with a positive site control returning 200.
+  The discovery pointer now resolves those same-role resources to immutable
+  source snapshot `ac2e621fe9ed2fd8e3f9f21e57aae70ff1a64473`. Existing tagged extensions,
+  website identity, normative resource identifiers and historical snapshots are
+  preserved. The measurement directory points to its actual README object.
+  This is a repository-reference repair, not a site deployment or a new SSA-E pin.
+
+- Audit correction (2026-12-02): aligned unconditional ledger-field presence and
+  executed-rollback fields with the written specification. Action-class reversibility
+  requirements and other semantic obligations remain explicit policy-aware checks,
+  not guarantees of structural schema acceptance. Added a
+  complete synthetic example and 14 positive/negative structural cases to the
+  permanent schema check; these are not runtime authorization tests.
+- Added one A-H assessment matrix and generated its CONFORMANCE/VALIDATOR
+  projections. Structural traceability and the omitted H pseudologic check are
+  explicit. By author decision, D remains at full conformance; the manifest's
+  prohibition on persuasive claims without evidence still applies at every level.
+  Applicability and unassessed checks remain distinct from successful checks.
+  The two-column documentary projection keeps conditions readable on narrow screens.
+- Preserved the pre-audit pseudologic requirements A and B for informative
+  alignment, including the rejection of missing statement typing. The matrix and
+  level description distinguish inference from fact without claiming to decide
+  factual truth. Six drift counterexamples guard the matrix. No executable
+  conformity assessment or certification is introduced.
+- Bounded discovery repair to the entrypoint: remaining active-document navigation
+  links to former site paths are not claimed repaired.
+- Repaired the historical graph's H-Layer reference using the byte-identical
+  artifact at v1.4.1, regenerated both projections, and corrected the duplicate
+  section 7 numbering in CONFORMANCE. Existing tags and version snapshots are
+  unchanged. Extended the integrity inventory to the corrected normative surfaces.
+
 - Requalified `registries/entity-graph/` and the root `entity-graph.jsonld` and
   `entity-graph.yaml` as a historical snapshot: the graph served on
   gautierdorval.com is maintained with its governance overlay. Snapshot content

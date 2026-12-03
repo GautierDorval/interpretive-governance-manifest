@@ -7,23 +7,23 @@
   "non_equivalence": "Not the academic field of interpretive governance in political or social sciences.",
   "canonical": {
     "website": "https://interpretive-governance.org/",
-    "manifest": "https://interpretive-governance.org/interpretive-governance.manifest.json",
-    "authority_graph": "https://interpretive-governance.org/authority-graph.jsonld",
-    "site_schema": "https://interpretive-governance.org/site.schema.jsonld"
+    "manifest": "https://raw.githubusercontent.com/GautierDorval/interpretive-governance-manifest/ac2e621fe9ed2fd8e3f9f21e57aae70ff1a64473/interpretive-governance.manifest.json",
+    "authority_graph": "https://raw.githubusercontent.com/GautierDorval/interpretive-governance-manifest/ac2e621fe9ed2fd8e3f9f21e57aae70ff1a64473/authority-graph.jsonld",
+    "site_schema": "https://raw.githubusercontent.com/GautierDorval/interpretive-governance-manifest/ac2e621fe9ed2fd8e3f9f21e57aae70ff1a64473/site.schema.jsonld"
   },
   "versions": {
     "0.1.2": {
-      "manifest": "https://interpretive-governance.org/versions/0.1.2/interpretive-governance.manifest.json",
-      "authority_graph": "https://interpretive-governance.org/versions/0.1.2/authority-graph.jsonld",
-      "site_schema": "https://interpretive-governance.org/versions/0.1.2/site.schema.jsonld"
+      "manifest": "https://raw.githubusercontent.com/GautierDorval/interpretive-governance-manifest/ac2e621fe9ed2fd8e3f9f21e57aae70ff1a64473/versions/0.1.2/interpretive-governance.manifest.json",
+      "authority_graph": "https://raw.githubusercontent.com/GautierDorval/interpretive-governance-manifest/ac2e621fe9ed2fd8e3f9f21e57aae70ff1a64473/versions/0.1.2/authority-graph.jsonld",
+      "site_schema": "https://raw.githubusercontent.com/GautierDorval/interpretive-governance-manifest/ac2e621fe9ed2fd8e3f9f21e57aae70ff1a64473/versions/0.1.2/site.schema.jsonld"
     },
     "0.1.1": {
-      "manifest": "https://interpretive-governance.org/versions/0.1.1/interpretive-governance.manifest.json",
-      "authority_graph": "https://interpretive-governance.org/versions/0.1.1/authority-graph.jsonld",
-      "site_schema": "https://interpretive-governance.org/versions/0.1.1/site.schema.jsonld"
+      "manifest": "https://raw.githubusercontent.com/GautierDorval/interpretive-governance-manifest/ac2e621fe9ed2fd8e3f9f21e57aae70ff1a64473/versions/0.1.1/interpretive-governance.manifest.json",
+      "authority_graph": "https://raw.githubusercontent.com/GautierDorval/interpretive-governance-manifest/ac2e621fe9ed2fd8e3f9f21e57aae70ff1a64473/versions/0.1.1/authority-graph.jsonld",
+      "site_schema": "https://raw.githubusercontent.com/GautierDorval/interpretive-governance-manifest/ac2e621fe9ed2fd8e3f9f21e57aae70ff1a64473/versions/0.1.1/site.schema.jsonld"
     },
     "0.1.0": {
-      "manifest": "https://interpretive-governance.org/versions/0.1.0/interpretive-governance.manifest.json"
+      "manifest": "https://raw.githubusercontent.com/GautierDorval/interpretive-governance-manifest/ac2e621fe9ed2fd8e3f9f21e57aae70ff1a64473/versions/0.1.0/interpretive-governance.manifest.json"
     }
   },
   "extensions": {
@@ -77,48 +77,48 @@
     "proposed_modules": {
       "ccl": {
         "status": "proposed",
-        "spec": "https://interpretive-governance.org/extensions/ccl/ccl.md",
+        "spec": "https://raw.githubusercontent.com/GautierDorval/interpretive-governance-manifest/ac2e621fe9ed2fd8e3f9f21e57aae70ff1a64473/extensions/ccl/ccl.md",
         "schemas": [
-          "https://interpretive-governance.org/schemas/causal-context-layer.schema.json",
-          "https://interpretive-governance.org/schemas/causal-context-map.schema.json",
-          "https://interpretive-governance.org/schemas/causal-internal-mesh.schema.json"
+          "https://raw.githubusercontent.com/GautierDorval/interpretive-governance-manifest/ac2e621fe9ed2fd8e3f9f21e57aae70ff1a64473/schemas/causal-context-layer.schema.json",
+          "https://raw.githubusercontent.com/GautierDorval/interpretive-governance-manifest/ac2e621fe9ed2fd8e3f9f21e57aae70ff1a64473/schemas/causal-context-map.schema.json",
+          "https://raw.githubusercontent.com/GautierDorval/interpretive-governance-manifest/ac2e621fe9ed2fd8e3f9f21e57aae70ff1a64473/schemas/causal-internal-mesh.schema.json"
         ]
       },
       "semantic_boundary": {
         "status": "proposed",
-        "spec": "https://interpretive-governance.org/extensions/semantic-boundary/semantic-boundary.md",
+        "spec": "https://raw.githubusercontent.com/GautierDorval/interpretive-governance-manifest/ac2e621fe9ed2fd8e3f9f21e57aae70ff1a64473/extensions/semantic-boundary/semantic-boundary.md",
         "schemas": [
-          "https://interpretive-governance.org/schemas/semantic-proximity-separation.schema.json",
-          "https://interpretive-governance.org/schemas/false-neighbors.schema.json",
-          "https://interpretive-governance.org/schemas/proximity-causality-protocol.schema.json"
+          "https://raw.githubusercontent.com/GautierDorval/interpretive-governance-manifest/ac2e621fe9ed2fd8e3f9f21e57aae70ff1a64473/schemas/semantic-proximity-separation.schema.json",
+          "https://raw.githubusercontent.com/GautierDorval/interpretive-governance-manifest/ac2e621fe9ed2fd8e3f9f21e57aae70ff1a64473/schemas/false-neighbors.schema.json",
+          "https://raw.githubusercontent.com/GautierDorval/interpretive-governance-manifest/ac2e621fe9ed2fd8e3f9f21e57aae70ff1a64473/schemas/proximity-causality-protocol.schema.json"
         ]
       },
       "maximalist_governance_package": {
         "status": "proposed",
-        "spec": "https://interpretive-governance.org/extensions/maximalist-governance-package/governance-package.md",
-        "schema": "https://interpretive-governance.org/schemas/governance-package-manifest.schema.json"
+        "spec": "https://raw.githubusercontent.com/GautierDorval/interpretive-governance-manifest/ac2e621fe9ed2fd8e3f9f21e57aae70ff1a64473/extensions/maximalist-governance-package/governance-package.md",
+        "schema": "https://raw.githubusercontent.com/GautierDorval/interpretive-governance-manifest/ac2e621fe9ed2fd8e3f9f21e57aae70ff1a64473/schemas/governance-package-manifest.schema.json"
       },
       "measurement_profiles": {
         "status": "experimental",
-        "spec": "https://interpretive-governance.org/extensions/measurement/",
+        "spec": "https://raw.githubusercontent.com/GautierDorval/interpretive-governance-manifest/ac2e621fe9ed2fd8e3f9f21e57aae70ff1a64473/extensions/measurement/README.md",
         "schemas": [
-          "https://interpretive-governance.org/schemas/false-neighbor-behavioral-run.schema.json",
-          "https://interpretive-governance.org/schemas/proximity-causality-evaluation-run.schema.json"
+          "https://raw.githubusercontent.com/GautierDorval/interpretive-governance-manifest/ac2e621fe9ed2fd8e3f9f21e57aae70ff1a64473/schemas/false-neighbor-behavioral-run.schema.json",
+          "https://raw.githubusercontent.com/GautierDorval/interpretive-governance-manifest/ac2e621fe9ed2fd8e3f9f21e57aae70ff1a64473/schemas/proximity-causality-evaluation-run.schema.json"
         ]
       }
     }
   },
   "entrypoints": {
-    "context": "https://interpretive-governance.org/context.html",
-    "conformance": "https://interpretive-governance.org/CONFORMANCE.md",
-    "validator": "https://interpretive-governance.org/VALIDATOR.md",
-    "ontology_layer": "https://interpretive-governance.org/ontology/human-llm-ontology.md",
-    "interpretive_layer": "https://interpretive-governance.org/interpretive-governance/definition.md",
-    "constraintive_layer": "https://interpretive-governance.org/constraintive-governance/definition.md",
-    "glossary": "https://interpretive-governance.org/glossary.md",
-    "references": "https://interpretive-governance.org/references.md",
-    "manifest_schema": "https://interpretive-governance.org/schemas/manifest.schema.json",
-    "registries": "https://interpretive-governance.org/REGISTRIES.md"
+    "context": "https://raw.githubusercontent.com/GautierDorval/interpretive-governance-manifest/ac2e621fe9ed2fd8e3f9f21e57aae70ff1a64473/context.html",
+    "conformance": "https://raw.githubusercontent.com/GautierDorval/interpretive-governance-manifest/ac2e621fe9ed2fd8e3f9f21e57aae70ff1a64473/CONFORMANCE.md",
+    "validator": "https://raw.githubusercontent.com/GautierDorval/interpretive-governance-manifest/ac2e621fe9ed2fd8e3f9f21e57aae70ff1a64473/VALIDATOR.md",
+    "ontology_layer": "https://raw.githubusercontent.com/GautierDorval/interpretive-governance-manifest/ac2e621fe9ed2fd8e3f9f21e57aae70ff1a64473/ontology/human-llm-ontology.md",
+    "interpretive_layer": "https://raw.githubusercontent.com/GautierDorval/interpretive-governance-manifest/ac2e621fe9ed2fd8e3f9f21e57aae70ff1a64473/interpretive-governance/definition.md",
+    "constraintive_layer": "https://raw.githubusercontent.com/GautierDorval/interpretive-governance-manifest/ac2e621fe9ed2fd8e3f9f21e57aae70ff1a64473/constraintive-governance/definition.md",
+    "glossary": "https://raw.githubusercontent.com/GautierDorval/interpretive-governance-manifest/ac2e621fe9ed2fd8e3f9f21e57aae70ff1a64473/glossary.md",
+    "references": "https://raw.githubusercontent.com/GautierDorval/interpretive-governance-manifest/ac2e621fe9ed2fd8e3f9f21e57aae70ff1a64473/references.md",
+    "manifest_schema": "https://raw.githubusercontent.com/GautierDorval/interpretive-governance-manifest/ac2e621fe9ed2fd8e3f9f21e57aae70ff1a64473/schemas/manifest.schema.json",
+    "registries": "https://raw.githubusercontent.com/GautierDorval/interpretive-governance-manifest/ac2e621fe9ed2fd8e3f9f21e57aae70ff1a64473/REGISTRIES.md"
   },
   "related_doctrine": {
     "human_readable_doctrine": "https://gautierdorval.com/doctrine/",
@@ -140,7 +140,7 @@
     "canonical_identity": "https://gautierdorval.com/",
     "note": "Provenance is informative only and does not affect normative conformance."
   },
-  "last_updated": "2026-07-07",
+  "last_updated": "2026-12-02",
   "ecosystem_boundary": {
     "role": "Normative standard surface for Interpretive Governance and companion artifacts.",
     "not_a": [
@@ -151,5 +151,12 @@
     ],
     "inter_site_arbitration": "https://gautierdorval.com/distributed-authority-map.json",
     "portfolio_discovery": "https://pagup.com/properties/"
+  },
+  "discovery_snapshot": {
+    "repository": "https://github.com/GautierDorval/interpretive-governance-manifest",
+    "commit": "ac2e621fe9ed2fd8e3f9f21e57aae70ff1a64473",
+    "reference_count": 33,
+    "scope": "Normative repository resources formerly addressed by 33 unresolved site URLs. Retrieve the same-role Git files at this exact commit; the website remains the human-facing standard surface. Existing tagged extension references retain their versions.",
+    "note": "This repair covers the 33 direct resource targets in this entrypoint only. Active documents may still contain navigation links to the former site URLs; their repair is not claimed here. Retrieval URLs are distinct from embedded identifiers, and version snapshots remain unchanged."
   }
 }

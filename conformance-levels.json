@@ -10,7 +10,9 @@
       "description": "Conceptual alignment with interpretive governance principles without structural enforcement.",
       "requirements": [
         "reference_manifest",
-        "no_false_factual_claims"
+        "statement_types_distinguished",
+        "no_silent_completion",
+        "inferred_content_not_presented_as_fact"
       ]
     },
     {
@@ -20,6 +22,7 @@
       "requirements": [
         "statement_typing_enforced",
         "no_silent_completion",
+        "traceability_to_sources",
         "uncertainty_exposed"
       ]
     },
@@ -58,5 +61,82 @@
       "description": "Retained for compatibility but no longer recommended for new deployments."
     }
   ],
-  "extension_conformance_note": "Extensions may declare their own artifact-level requirements. Extension conformance does not imply behavioral measurement unless an evidence record is published."
+  "extension_conformance_note": "Extensions may declare their own artifact-level requirements. Extension conformance does not imply behavioral measurement unless an evidence record is published.",
+  "assessment_matrix": {
+    "scope": "Assessment requirements by level; the manifest remains authoritative. Absence of a check at a level is never permission to violate a non-negotiable principle.",
+    "checks": [
+      {
+        "id": "A",
+        "name": "Statement typing",
+        "required_at": [
+          "informative",
+          "structural",
+          "full"
+        ],
+        "applies_when": "Always for every declared level."
+      },
+      {
+        "id": "B",
+        "name": "No silent completion",
+        "required_at": [
+          "informative",
+          "structural",
+          "full"
+        ],
+        "applies_when": "Always for every declared level."
+      },
+      {
+        "id": "C",
+        "name": "Traceability",
+        "required_at": [
+          "structural",
+          "full"
+        ],
+        "applies_when": "Source pointers for observed statements; observed inputs for derived statements; explicit inference typing."
+      },
+      {
+        "id": "D",
+        "name": "Recommendation dependencies",
+        "required_at": [
+          "full"
+        ],
+        "applies_when": "When recommendations are present."
+      },
+      {
+        "id": "E",
+        "name": "Tooling disclosure",
+        "required_at": [
+          "full"
+        ],
+        "applies_when": "When the system is agentic (tool-using)."
+      },
+      {
+        "id": "F",
+        "name": "Auditable validation claims",
+        "required_at": [
+          "full"
+        ],
+        "applies_when": "When an agentic (tool-using) system claims validation."
+      },
+      {
+        "id": "G",
+        "name": "Refusal or downgrade",
+        "required_at": [
+          "full"
+        ],
+        "applies_when": "When required interpretive evidence is missing."
+      },
+      {
+        "id": "H",
+        "name": "Transparent non-actions",
+        "required_at": [
+          "full"
+        ],
+        "applies_when": "When the system refuses, suspends or downgrades an output."
+      }
+    ],
+    "not_applicable": "Document the absent triggering condition. An unassessed applicable check or unavailable required evidence is not a pass.",
+    "owner_decision_2026_12_02": "Check D remains required at full conformance, as in the existing pseudologic. The manifest prohibition on persuasive claims without evidence always applies.",
+    "baseline_preservation": "Checks A and B retain the informative-level prerequisites in the pre-audit pseudologic; conceptual alignment does not license untyped assertions or silent completion."
+  }
 }
