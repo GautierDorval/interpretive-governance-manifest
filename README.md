@@ -451,3 +451,8 @@ This repository is dual-licensed:
 
 See: `LICENSE` and `LICENSES/`.
 
+## Related archived doctrinal publication
+
+Gautier Dorval’s **SSA-E + A2 + Dual Web doctrine: doctrinal foundations and bounded governance modules**, report version 1.4.0, was published on 3 December 2026. [Edition DOI: 10.5281/zenodo.24789241](https://doi.org/10.5281/zenodo.24789241) · [BibTeX](docs/publications/zenodo-24789241.bib).
+
+The edition contains an English companion report with a French abstract and preserves [source release v1.4.0 at commit `944608145eebdfa8ca5e6f1c6aa7a3c0be777886`](https://github.com/GautierDorval/ssa-e-a2-doctrine/tree/944608145eebdfa8ca5e6f1c6aa7a3c0be777886). This bibliographic reference does not replace the parent standard, alter normative dependencies or update the historically pinned Q-Layer link. CCL and semantic-boundary remain proposed; SSA-E-R remains 0.1 (RFC).
