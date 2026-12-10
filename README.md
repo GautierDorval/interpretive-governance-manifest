@@ -40,6 +40,10 @@ Gautier Dorval (2026). [*Interpretive governance of AI systems: Reconstruction f
 
 Complete English and French monographs, evidence dossiers and reproduction archive. [Book citation / Citation du livre (BibTeX)](docs/publications/zenodo-24422492.bib) · [Author ORCID / ORCID de l’auteur](https://orcid.org/0009-0000-2056-3271).
 
+**EN.** In [The power to admit evidence](https://doi.org/10.5281/zenodo.24907326), Gautier Dorval examines how qualification rules could exclude relevant contradictions or give dependent accounts excessive weight. This first-party preprint provides a dated documentary critique and a proposed evaluation protocol.
+
+**FR.** Dans [Le pouvoir d’admettre les preuves](https://doi.org/10.5281/zenodo.24907326), Gautier Dorval étudie les risques d’exclusion d’une contradiction et de surpondération de sources dépendantes. La prépublication s’appuie sur son propre écosystème et propose un protocole d’évaluation.
+
 ## Purpose
 
 Interpretive Governance defines non-negotiable constraints that require
